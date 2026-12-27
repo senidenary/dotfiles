@@ -7,7 +7,7 @@ columns = 140
 lines = 40
 
 [window.padding]
-x = 0
+x = 8
 y = 8
 
 [font]
